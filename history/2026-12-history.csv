@@ -9,7 +9,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-12-01,PG-Sentinel,1,0,0,0,,0,0,0,0
 2026-12-01,PG-Shared-Lib,1,0,0,0,Python,0,0,0,0
 2026-12-01,PG-Synapse,1,0,0,0,,0,0,0,0
-2026-12-01,Platform-Genesis,3,0,0,0,Makefile,1,1,0,0
+2026-12-01,Platform-Genesis,3,0,0,0,HTML,1,1,0,0
 2026-12-02,PG-APP-Core,1,0,0,0,Python,0,0,0,0
 2026-12-02,PG-Airflow-DAGs,1,0,0,0,Python,0,0,0,0
 2026-12-02,PG-Analytics,1,0,0,0,Python,0,0,8,6
@@ -20,7 +20,7 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-12-02,PG-Sentinel,1,0,0,0,,0,0,0,0
 2026-12-02,PG-Shared-Lib,1,0,0,0,Python,0,0,1,1
 2026-12-02,PG-Synapse,1,0,0,0,,0,0,0,0
-2026-12-02,Platform-Genesis,3,0,0,0,Makefile,0,0,1,1
+2026-12-02,Platform-Genesis,3,0,0,0,HTML,0,0,1,1
 2026-12-03,PG-APP-Core,1,0,0,0,Python,0,0,0,0
 2026-12-03,PG-Airflow-DAGs,1,0,0,0,Python,0,0,0,0
 2026-12-03,PG-Analytics,1,0,0,0,Python,0,0,6,4
@@ -31,4 +31,15 @@ date,repository,stars,forks,watchers,open_issues,language,views,unique_views,clo
 2026-12-03,PG-Sentinel,1,0,0,0,,0,0,0,0
 2026-12-03,PG-Shared-Lib,1,0,0,0,Python,0,0,0,0
 2026-12-03,PG-Synapse,1,0,0,0,,0,0,0,0
-2026-12-03,Platform-Genesis,3,0,0,0,Makefile,0,0,0,0
+2026-12-03,Platform-Genesis,3,0,0,0,HTML,0,0,0,0
+2026-12-04,PG-APP-Core,1,0,0,0,Python,0,0,0,0
+2026-12-04,PG-Airflow-DAGs,1,0,0,0,Python,1,1,0,0
+2026-12-04,PG-Analytics,1,0,0,0,Python,0,0,7,5
+2026-12-04,PG-Core,1,0,0,0,,3,1,0,0
+2026-12-04,PG-Cortex,1,0,0,0,,0,0,0,0
+2026-12-04,PG-Edge-Container,1,0,0,0,Makefile,0,0,0,0
+2026-12-04,PG-Infrastructure,1,0,0,0,Makefile,0,0,1,1
+2026-12-04,PG-Sentinel,1,0,0,0,,0,0,0,0
+2026-12-04,PG-Shared-Lib,1,0,0,0,Python,0,0,0,0
+2026-12-04,PG-Synapse,1,0,0,0,,0,0,0,0
+2026-12-04,Platform-Genesis,3,0,0,0,HTML,16,1,0,0
