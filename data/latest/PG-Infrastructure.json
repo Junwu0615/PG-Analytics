@@ -20,21 +20,9 @@
     },
     "traffic": {
         "views": {
-            "count": 8,
+            "count": 16,
             "uniques": 4,
             "daily": {
-                "2026-11-25": {
-                    "count": 2,
-                    "uniques": 2
-                },
-                "2026-11-26": {
-                    "count": 0,
-                    "uniques": 0
-                },
-                "2026-11-27": {
-                    "count": 0,
-                    "uniques": 0
-                },
                 "2026-11-28": {
                     "count": 1,
                     "uniques": 1
@@ -78,25 +66,25 @@
                 "2026-12-08": {
                     "count": 0,
                     "uniques": 0
+                },
+                "2026-12-09": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-10": {
+                    "count": 7,
+                    "uniques": 1
+                },
+                "2026-12-11": {
+                    "count": 3,
+                    "uniques": 1
                 }
             }
         },
         "clones": {
-            "count": 11,
+            "count": 10,
             "uniques": 9,
             "daily": {
-                "2026-11-25": {
-                    "count": 3,
-                    "uniques": 3
-                },
-                "2026-11-26": {
-                    "count": 1,
-                    "uniques": 1
-                },
-                "2026-11-27": {
-                    "count": 0,
-                    "uniques": 0
-                },
                 "2026-11-28": {
                     "count": 3,
                     "uniques": 2
@@ -138,11 +126,23 @@
                     "uniques": 1
                 },
                 "2026-12-08": {
+                    "count": 0,
+                    "uniques": 0
+                },
+                "2026-12-09": {
+                    "count": 1,
+                    "uniques": 1
+                },
+                "2026-12-10": {
+                    "count": 2,
+                    "uniques": 2
+                },
+                "2026-12-11": {
                     "count": 0,
                     "uniques": 0
                 }
             }
         }
     },
-    "generated_at": "2026-12-11T08:02:02.556359"
+    "generated_at": "2026-12-12T08:10:39.363970"
 }
