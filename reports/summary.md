@@ -5,7 +5,7 @@
 | *📁 Total Repositories* | *11* |
 | *⭐ Total Stars* | *13* |
 | *🍴 Total Forks* | *0* |
-| *📩 Total Commit* | *1535* |
+| *📩 Total Commit* | *1536* |
 | *📦 Size ( MB )* | *80.22* |
 | *👀 Total Views* | *1494* |
 | *👤 Total Unique Visitors* | *416* |
