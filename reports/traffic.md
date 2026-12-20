@@ -2,19 +2,19 @@
 
 | *📁 Repository* | *👀 Views* | *👤 Views Unique* | *📥 Clones* | *👤 Clones Unique* |
 |:--|--:|--:|--:|--:|
-| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *267* | *10* | *85* | *48* |
-| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *6* | *2* | *7* | *6* |
-| _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *3* | *1* | *6* | *6* |
-| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *3* | *1* | *3* | *3* |
-| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *3* | *1* | *5* | *5* |
-| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *5* | *3* | *193* | *96* |
-| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *29* | *1* | *7* | *7* |
-| _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *5* | *3* | *4* | *4* |
-| _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *4* | *2* | *6* | *5* |
-| _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *4* | *1* | *4* | *4* |
-| _**[PG-Airflow-DAGs](https://github.com/Junwu0615/PG-Airflow-DAGs)**_ | *3* | *1* | *4* | *4* |
+| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *226* | *10* | *55* | *34* |
+| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *4* | *2* | *5* | *4* |
+| _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *0* | *0* | *5* | *5* |
+| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *0* | *0* | *1* | *1* |
+| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *0* | *0* | *3* | *3* |
+| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *2* | *2* | *199* | *100* |
+| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *26* | *1* | *7* | *7* |
+| _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *2* | *2* | *4* | *4* |
+| _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *1* | *1* | *5* | *4* |
+| _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *0* | *0* | *4* | *4* |
+| _**[PG-Airflow-DAGs](https://github.com/Junwu0615/PG-Airflow-DAGs)**_ | *0* | *0* | *3* | *3* |
 - ### *Summary*
-  - *👀 Views :　332*
-  - *👤 Unique Visitors :　26*
-  - *📥 Clones :　324*
-  - *👤 Unique Cloners :　188*
+  - *👀 Views :　261*
+  - *👤 Unique Visitors :　18*
+  - *📥 Clones :　291*
+  - *👤 Unique Cloners :　169*
