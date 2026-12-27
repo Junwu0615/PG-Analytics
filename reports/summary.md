@@ -5,9 +5,9 @@
 | *📁 Total Repositories* | *11* |
 | *⭐ Total Stars* | *13* |
 | *🍴 Total Forks* | *0* |
-| *📩 Total Commit* | *1548* |
-| *📦 Size ( MB )* | *80.28* |
-| *👀 Total Views* | *1519* |
-| *👤 Total Unique Visitors* | *433* |
-| *📥 Total Clones* | *3388* |
-| *👤 Total Unique Cloners* | *2276* |
+| *📩 Total Commit* | *1549* |
+| *📦 Size ( MB )* | *80.29* |
+| *👀 Total Views* | *1520* |
+| *👤 Total Unique Visitors* | *434* |
+| *📥 Total Clones* | *3410* |
+| *👤 Total Unique Cloners* | *2291* |
