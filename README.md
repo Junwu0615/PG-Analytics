@@ -9,7 +9,7 @@
 
 <!-- update_time:start -->
 >
-> _Generated at [ UTC+0 ] :　2026-12-31T21:50:47_
+> _Generated at [ UTC+0 ] :　2027-01-01T22:12:36_
 
 <!-- update_time:end -->
 
@@ -119,12 +119,12 @@ tree -I 'venv|.git|__pycache__|docs|logs|assets|kafka_data|charts'
 | *📁 Total Repositories* | *11* |
 | *⭐ Total Stars* | *13* |
 | *🍴 Total Forks* | *0* |
-| *📩 Total Commit* | *1553* |
-| *📦 Size ( MB )* | *80.31* |
-| *👀 Total Views* | *1533* |
-| *👤 Total Unique Visitors* | *439* |
-| *📥 Total Clones* | *3499* |
-| *👤 Total Unique Cloners* | *2355* |
+| *📩 Total Commit* | *1554* |
+| *📦 Size ( MB )* | *80.32* |
+| *👀 Total Views* | *1534* |
+| *👤 Total Unique Visitors* | *440* |
+| *📥 Total Clones* | *3514* |
+| *👤 Total Unique Cloners* | *2367* |
 <!-- summary:end -->
 
 <br>
@@ -140,7 +140,7 @@ tree -I 'venv|.git|__pycache__|docs|logs|assets|kafka_data|charts'
  | _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *1* | *0* | *4* | *0.01* | *2026-07-23* | *2026-07-03* |
  | _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *1* | *0* | *6* | *0.01* | *2026-07-23* | *2026-07-03* |
  | _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *1* | *0* | *3* | *0.00* | *2026-07-23* | *2026-07-03* |
- | _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *1* | *0* | *354* | *0.79* | *2026-12-30* | *2026-07-03* |
+ | _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *1* | *0* | *355* | *0.80* | *2026-12-31* | *2026-07-03* |
  | _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *1* | *0* | *364* | *4.98* | *2026-08-09* | *2026-05-08* |
  | _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *1* | *0* | *63* | *0.12* | *2026-07-23* | *2026-05-08* |
  | _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *1* | *0* | *21* | *0.05* | *2026-07-23* | *2026-05-08* |
@@ -157,21 +157,21 @@ tree -I 'venv|.git|__pycache__|docs|logs|assets|kafka_data|charts'
 
 | *📁 Repository* | *👀 Views* | *👤 Views Unique* | *📥 Clones* | *👤 Clones Unique* |
 |:--|--:|--:|--:|--:|
-| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *23* | *10* | *18* | *15* |
-| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *0* | *0* | *7* | *6* |
-| _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *0* | *0* | *10* | *9* |
-| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *0* | *0* | *5* | *5* |
-| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *1* | *1* | *7* | *6* |
-| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *0* | *0* | *244* | *108* |
-| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *7* | *2* | *11* | *9* |
+| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *22* | *10* | *18* | *15* |
+| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *0* | *0* | *9* | *8* |
+| _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *0* | *0* | *9* | *8* |
+| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *0* | *0* | *6* | *6* |
+| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *1* | *1* | *8* | *7* |
+| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *0* | *0* | *232* | *105* |
+| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *7* | *2* | *12* | *10* |
 | _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *2* | *2* | *9* | *8* |
 | _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *1* | *1* | *9* | *8* |
-| _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *0* | *0* | *6* | *5* |
+| _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *0* | *0* | *5* | *4* |
 | _**[PG-Airflow-DAGs](https://github.com/Junwu0615/PG-Airflow-DAGs)**_ | *1* | *1* | *9* | *8* |
 - ### *Summary*
-  - *👀 Views :　35*
+  - *👀 Views :　34*
   - *👤 Unique Visitors :　17*
-  - *📥 Clones :　335*
+  - *📥 Clones :　326*
   - *👤 Unique Cloners :　187*
 <!-- traffic:end -->
 
@@ -184,13 +184,13 @@ tree -I 'venv|.git|__pycache__|docs|logs|assets|kafka_data|charts'
 
 | *📁 Repository* | *⭐ Stars ↕* | *🍴 Forks ↕* | *💡 Open Issues ↕* | *👀 Views ↕* | *📥 Clones ↕* |
 |:--|--:|--:|--:|--:|--:|
-| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *+0* | *+0* | *+0* | *304* | *102* | 
-| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *+0* | *+0* | *+0* | *9* | *14* | 
+| _**[Platform-Genesis](https://github.com/Junwu0615/Platform-Genesis)**_ | *+0* | *+0* | *+0* | *305* | *102* | 
+| _**[PG-Core](https://github.com/Junwu0615/PG-Core)**_ | *+0* | *+0* | *+0* | *9* | *16* | 
 | _**[PG-Synapse](https://github.com/Junwu0615/PG-Synapse)**_ | *+0* | *+0* | *+0* | *3* | *15* | 
-| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *+0* | *+0* | *+0* | *3* | *8* | 
-| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *+0* | *+0* | *+0* | *4* | *12* | 
-| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *+0* | *+0* | *+0* | *5* | *424* | 
-| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *+0* | *+0* | *+0* | *32* | *19* | 
+| _**[PG-Cortex](https://github.com/Junwu0615/PG-Cortex)**_ | *+0* | *+0* | *+0* | *3* | *9* | 
+| _**[PG-Sentinel](https://github.com/Junwu0615/PG-Sentinel)**_ | *+0* | *+0* | *+0* | *4* | *13* | 
+| _**[PG-Analytics](https://github.com/Junwu0615/PG-Analytics)**_ | *+0* | *+0* | *+0* | *5* | *434* | 
+| _**[PG-Infrastructure](https://github.com/Junwu0615/PG-Infrastructure)**_ | *+0* | *+0* | *+0* | *32* | *20* | 
 | _**[PG-APP-Core](https://github.com/Junwu0615/PG-APP-Core)**_ | *+0* | *+0* | *+0* | *6* | *13* | 
 | _**[PG-Shared-Lib](https://github.com/Junwu0615/PG-Shared-Lib)**_ | *+0* | *+0* | *+0* | *4* | *15* | 
 | _**[PG-Edge-Container](https://github.com/Junwu0615/PG-Edge-Container)**_ | *+0* | *+0* | *+0* | *4* | *9* | 
